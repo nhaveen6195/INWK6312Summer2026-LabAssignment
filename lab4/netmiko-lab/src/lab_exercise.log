@@ -1,0 +1,164 @@
+2026-05-19 16:11:02,910 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:11:03,453 - INFO - Authentication (password) successful!
+2026-05-19 16:11:03,820 - INFO - Logged into R1 successfully
+2026-05-19 16:11:17,401 - ERROR - Error on R1: 
+
+Pattern not detected: 'R01.*' in output.
+
+Things you might try to fix this:
+1. Adjust the regex pattern to better identify the terminating string. Note, in
+many situations the pattern is automatically based on the network device's prompt.
+2. Increase the read_timeout to a larger value.
+
+You can also look at the Netmiko session_log or debug log for more information.
+
+
+2026-05-19 16:11:17,406 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:11:17,754 - INFO - Authentication (password) successful!
+2026-05-19 16:11:17,984 - INFO - Logged into R2 successfully
+2026-05-19 16:11:30,424 - ERROR - Error on R2: 
+
+Pattern not detected: 'R02.*' in output.
+
+Things you might try to fix this:
+1. Adjust the regex pattern to better identify the terminating string. Note, in
+many situations the pattern is automatically based on the network device's prompt.
+2. Increase the read_timeout to a larger value.
+
+You can also look at the Netmiko session_log or debug log for more information.
+
+
+2026-05-19 16:11:30,432 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:11:30,956 - INFO - Authentication (password) successful!
+2026-05-19 16:11:31,303 - INFO - Logged into R3 successfully
+2026-05-19 16:11:43,851 - ERROR - Error on R3: 
+
+Pattern not detected: 'R03.*' in output.
+
+Things you might try to fix this:
+1. Adjust the regex pattern to better identify the terminating string. Note, in
+many situations the pattern is automatically based on the network device's prompt.
+2. Increase the read_timeout to a larger value.
+
+You can also look at the Netmiko session_log or debug log for more information.
+
+
+2026-05-19 16:11:43,857 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:11:44,207 - INFO - Authentication (password) successful!
+2026-05-19 16:11:44,498 - INFO - Logged into R4 successfully
+2026-05-19 16:11:56,907 - ERROR - Error on R4: 
+
+Pattern not detected: 'R04.*' in output.
+
+Things you might try to fix this:
+1. Adjust the regex pattern to better identify the terminating string. Note, in
+many situations the pattern is automatically based on the network device's prompt.
+2. Increase the read_timeout to a larger value.
+
+You can also look at the Netmiko session_log or debug log for more information.
+
+
+2026-05-19 16:18:52,433 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:18:54,950 - INFO - Authentication (password) failed.
+2026-05-19 16:18:54,952 - ERROR - Error on R1: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.101:22
+
+
+Authentication failed.
+2026-05-19 16:18:54,956 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:18:57,485 - INFO - Authentication (password) failed.
+2026-05-19 16:18:57,487 - ERROR - Error on R2: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.102:22
+
+
+Authentication failed.
+2026-05-19 16:18:57,490 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:19:00,026 - INFO - Authentication (password) failed.
+2026-05-19 16:19:00,032 - ERROR - Error on R3: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.103:22
+
+
+Authentication failed.
+2026-05-19 16:19:00,037 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:19:02,575 - INFO - Authentication (password) failed.
+2026-05-19 16:19:02,578 - ERROR - Error on R4: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.104:22
+
+
+Authentication failed.
+2026-05-19 16:20:08,109 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:20:10,644 - INFO - Authentication (password) failed.
+2026-05-19 16:20:10,646 - ERROR - Error on R1: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.101:22
+
+
+Authentication failed.
+2026-05-19 16:20:10,650 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:20:13,193 - INFO - Authentication (password) failed.
+2026-05-19 16:20:13,195 - ERROR - Error on R2: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.102:22
+
+
+Authentication failed.
+2026-05-19 16:20:13,199 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:20:15,743 - INFO - Authentication (password) failed.
+2026-05-19 16:20:15,748 - ERROR - Error on R3: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.103:22
+
+
+Authentication failed.
+2026-05-19 16:20:15,763 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 16:20:18,295 - INFO - Authentication (password) failed.
+2026-05-19 16:20:18,297 - ERROR - Error on R4: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.104:22
+
+
+Authentication failed.

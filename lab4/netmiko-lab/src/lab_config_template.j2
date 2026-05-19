@@ -1,0 +1,33 @@
+no ip domain lookup
+hostname {{ router.hostname }}
+
+line con 0
+ logging synchronous
+exit
+
+interface {{ router.loopback.name }}
+ ip address {{ router.loopback.ip }} {{ router.loopback.mask }}
+ no shutdown
+
+{% for interface in router.interfaces %}
+interface {{ interface.name }}
+{% if interface.vlan is defined %}
+ encapsulation dot1Q {{ interface.vlan }}
+ ip address {{ interface.ip }} {{ interface.mask }}
+{% endif %}
+ no shutdown
+{% endfor %}
+
+router rip
+ version 2
+{% for network in router.rip_networks %}
+ network {{ network }}
+{% endfor %}
+ no auto-summary
+exit
+
+line vty 0 4
+ password inwk
+ login
+ transport input all
+exit
